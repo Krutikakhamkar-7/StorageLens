@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>StorageLens</title>
+
+    <link
+        rel="stylesheet"
+        href="popup.css"
+    >
+</head>
+
+<body>
+
+    <div class="extension-container">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    🔍
+                </div>
+
+                <div>
+                    <h1>StorageLens</h1>
+
+                    <p>
+                        Browser Storage Explorer
+                    </p>
+                </div>
+
+            </div>
+
+            <button
+                id="refreshBtn"
+                class="icon-btn"
+                title="Refresh Storage"
+            >
+                ↻
+            </button>
+
+        </header>
+
+
+        <!-- Current Website -->
+
+        <section class="website-card">
+
+            <span class="status-dot"></span>
+
+            <div>
+
+                <p>Current Website</p>
+
+                <h3 id="websiteName">
+                    Loading...
+                </h3>
+
+            </div>
+
+        </section>
+
+
+        <!-- Storage Statistics -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <span>📦</span>
+
+                <div>
+
+                    <h3 id="totalItems">
+                        0
+                    </h3>
+
+                    <p>Total Items</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>💾</span>
+
+                <div>
+
+                    <h3 id="totalSize">
+                        0 B
+                    </h3>
+
+                    <p>Total Size</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Search -->
+
+        <div class="search-box">
+
+            <span>⌕</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by key or value..."
+            >
+
+        </div>
+
+
+        <!-- Storage Filters -->
+
+        <div class="filters">
+
+            <button
+                class="filter-btn active"
+                data-filter="all"
+            >
+                All
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="localStorage"
+            >
+                Local
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="sessionStorage"
+            >
+                Session
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="cookie"
+            >
+                Cookies
+            </button>
+
+        </div>
+
+
+        <!-- Storage Entries -->
+
+        <main>
+
+            <div class="section-heading">
+
+                <h2>
+                    Storage Entries
+                </h2>
+
+                <button
+                    id="clearAllBtn"
+                    class="clear-btn"
+                >
+                    Clear All
+                </button>
+
+            </div>
+
+
+            <div id="storageList">
+
+                <div class="empty-state">
+
+                    <div>
+                        🗄️
+                    </div>
+
+                    <h3>
+                        Loading storage data...
+                    </h3>
+
+                    <p>
+                        Please wait while StorageLens
+                        reads the current website.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </main>
+
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>
+                StorageLens v1.0
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="popup.js"></script>
+
+</body>
+
+</html>

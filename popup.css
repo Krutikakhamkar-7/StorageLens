@@ -1,0 +1,382 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 430px;
+    min-height: 600px;
+    font-family: Arial, sans-serif;
+    background: #f5f7ff;
+    color: #1f2937;
+}
+
+.extension-container {
+    min-height: 600px;
+    padding: 22px;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 14px;
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+    font-size: 23px;
+    box-shadow: 0 8px 20px
+        rgba(99, 102, 241, 0.25);
+}
+
+.logo h1 {
+    font-size: 23px;
+    color: #111827;
+}
+
+.logo p {
+    margin-top: 2px;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.icon-btn {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 12px;
+    background: white;
+    color: #6366f1;
+    font-size: 25px;
+    cursor: pointer;
+    box-shadow: 0 5px 18px
+        rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.icon-btn:hover {
+    background: #6366f1;
+    color: white;
+    transform: rotate(90deg);
+}
+
+/* ================= WEBSITE ================= */
+
+.website-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 17px;
+    margin-bottom: 18px;
+    background: linear-gradient(
+        135deg,
+        #6366f1,
+        #8b5cf6
+    );
+    color: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px
+        rgba(99, 102, 241, 0.25);
+}
+
+.status-dot {
+    width: 11px;
+    height: 11px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #4ade80;
+    box-shadow: 0 0 0 5px
+        rgba(74, 222, 128, 0.18);
+}
+
+.website-card p {
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+.website-card h3 {
+    max-width: 330px;
+    margin-top: 3px;
+    font-size: 15px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+/* ================= STATISTICS ================= */
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+    margin-bottom: 18px;
+}
+
+.stat-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 17px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px
+        rgba(0, 0, 0, 0.06);
+}
+
+.stat-card span {
+    font-size: 25px;
+}
+
+.stat-card h3 {
+    color: #6366f1;
+    font-size: 21px;
+}
+
+.stat-card p {
+    color: #6b7280;
+    font-size: 11px;
+}
+
+/* ================= SEARCH ================= */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    padding: 0 15px;
+    background: white;
+    border: 2px solid transparent;
+    border-radius: 13px;
+    box-shadow: 0 5px 18px
+        rgba(0, 0, 0, 0.05);
+    transition: 0.2s;
+}
+
+.search-box:focus-within {
+    border-color: #6366f1;
+}
+
+.search-box span {
+    color: #6b7280;
+    font-size: 22px;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 14px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+}
+
+/* ================= FILTERS ================= */
+
+.filters {
+    display: flex;
+    gap: 7px;
+    margin-bottom: 22px;
+}
+
+.filter-btn {
+    flex: 1;
+    padding: 9px 5px;
+    border: none;
+    border-radius: 10px;
+    background: #e9eaff;
+    color: #6366f1;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #6366f1;
+    color: white;
+}
+
+/* ================= SECTION ================= */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 13px;
+}
+
+.section-heading h2 {
+    font-size: 17px;
+}
+
+.clear-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 9px;
+    background: #fee2e2;
+    color: #dc2626;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.clear-btn:hover {
+    background: #dc2626;
+    color: white;
+}
+
+/* ================= STORAGE LIST ================= */
+
+#storageList {
+    max-height: 330px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+#storageList::-webkit-scrollbar {
+    width: 5px;
+}
+
+#storageList::-webkit-scrollbar-thumb {
+    background: #c7c9ff;
+    border-radius: 20px;
+}
+
+.storage-item {
+    margin-bottom: 12px;
+    padding: 15px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 5px 16px
+        rgba(0, 0, 0, 0.05);
+    transition: 0.25s;
+}
+
+.storage-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px
+        rgba(0, 0, 0, 0.08);
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.item-key {
+    max-width: 235px;
+    color: #111827;
+    font-size: 13px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.storage-type {
+    padding: 5px 8px;
+    border-radius: 20px;
+    background: #e0e7ff;
+    color: #4f46e5;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.item-value {
+    max-height: 70px;
+    margin: 11px 0;
+    padding: 10px;
+    overflow: auto;
+    border-radius: 9px;
+    background: #f8f9ff;
+    color: #4b5563;
+    font-family: monospace;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.item-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-size {
+    color: #9ca3af;
+    font-size: 10px;
+}
+
+.delete-btn {
+    padding: 6px 9px;
+    border: none;
+    border-radius: 7px;
+    background: #fee2e2;
+    color: #dc2626;
+    font-size: 10px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    color: white;
+}
+
+/* ================= EMPTY STATE ================= */
+
+.empty-state {
+    padding: 42px 20px;
+    text-align: center;
+    background: white;
+    border-radius: 16px;
+}
+
+.empty-state div {
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+
+.empty-state h3 {
+    margin-bottom: 7px;
+    font-size: 15px;
+}
+
+.empty-state p {
+    color: #6b7280;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    padding-top: 18px;
+    text-align: center;
+}
+
+footer p {
+    color: #9ca3af;
+    font-size: 10px;
+}
